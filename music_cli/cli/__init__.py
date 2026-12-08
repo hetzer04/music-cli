@@ -61,6 +61,7 @@ from .runtime import (
     start_daemon_background,
 )
 from .studio import studio_build, studio_doctor, studio_group, studio_plan, studio_trace
+from .ui import ui_cmd
 from .youtube import youtube_cached, youtube_clear, youtube_group, youtube_play, youtube_remove
 
 __all__ = [
@@ -127,6 +128,7 @@ __all__ = [
     "studio_group",
     "studio_plan",
     "studio_trace",
+    "ui_cmd",
     "update_radios_legacy",
     "volume",
     "youtube_cached",
